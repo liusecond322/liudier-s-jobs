@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>城市旅行写生本交流夜 · City Sketchbook Night</title>
+    <style>
+        .page {
+            display: inline-block;
+            background-color: #E3F7F7; /* 海盐青（尾号9要求） */
+            box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+            text-align: left;
+            max-width: 720px;
+            padding: 30px;
+            margin: 20px auto;
+            display: block; /* 修正为块级元素方便居中 */
+        }
+
+        /* 并集选择器（要求⑤） */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2D5B79;
+            font-family: "Microsoft YaHei", sans-serif;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 28px;
+            border-bottom: 2px solid #B3D9E8;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 22px;
+            margin-top: 25px;
+        }
+
+        h3 {
+            font-size: 18px;
+            color: #3A7CA8;
+        }
+
+        /* 段落样式 + 伪元素（要求⑥） */
+        p {
+            line-height: 1.8;
+            color: #333;
+            margin: 10px 0;
+        }
+
+        p::first-letter {
+            font-size: 24px;
+            color: #2D5B79;
+            font-weight: bold;
+            float: left;
+            margin-right: 5px;
+        }
+
+        div::first-line {
+            font-weight: bold;
+            color: #2D5B79;
+        }
+
+        /* ID选择器（要求④） */
+        p#intro {
+            font-size: 18px;
+            font-weight: bold;
+            color: #D64045;
+            background-color: #F0F8FB;
+            padding: 10px;
+            border-left: 4px solid #D64045;
+            margin: 20px 0;
+        }
+
+        /* 表格样式 */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th, td {
+            border: 1px solid #B3D9E8;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #F0F8FB;
+            color: #2D5B79;
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) {
+            background-color: #FAFCFD;
+        }
+
+        /* 后代选择器（要求①） */
+        div table a {
+            color: #3A7CA8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        div table a:hover {
+            color: #D64045;
+            text-decoration: underline;
+        }
+
+        /* 链接伪类（要求②） */
+        a:link {
+            color: #3A7CA8;
+            text-decoration: none;
+        }
+
+        a:visited {
+            color: #6A4C93;
+        }
+
+        a:hover {
+            color: #D64045;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        a:active {
+            color: #FF6B6B;
+        }
+
+        /* 带类名的链接（要求⑤） */
+        a.red {
+            color: #D64045;
+            background-color: #FFF5F5;
+            padding: 5px 10px;
+            border-radius: 3px;
+            margin-right: 15px;
+        }
+
+        a.blue {
+            color: #3A7CA8;
+            background-color: #F0F8FB;
+            padding: 5px 10px;
+            border-radius: 3px;
+        }
+
+        /* 底部公告区样式 */
+        .notice {
+            background-color: #F5FAFC;
+            padding: 20px;
+            border: 1px dashed #B3D9E8;
+            margin-top: 30px;
+        }
+
+        .notice p {
+            margin: 8px 0;
+            font-size: 14px;
+            color: #4A6FA5;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- ①顶部标题区 -->
+        <div>
+            <h1>曲水亭街 · 城市旅行写生本交流夜 · City Sketchbook Night</h1>
+            <!-- 标题包含济南真实地名“曲水亭街”（尾号9要求） -->
+        </div>
+
+        <!-- ②活动介绍区 -->
+        <div>
+            <h2>活动介绍</h2>
+            <p>当钢筋水泥的城市迎来暮色，总有些角落藏着不为人知的温柔。曲水亭街的青石板路、潺潺流水，芙蓉街的烟火气息，五龙潭的静谧绿荫，都是旅行写生的绝佳素材。本次交流夜邀请热爱旅行与绘画的你，带着专属写生本，分享旅途中的光影与故事。</p>
+            <p>旅行（travel）不仅是脚步的丈量，更是心灵的记录。无论是钢笔速写的线条张力，还是水彩晕染的色彩层次，每一页写生本都承载着独有的记忆。我们将围坐一堂，交流写生技巧、分享旅行中的趣闻，或许还能找到志同道合的旅伴，相约下一次城市探索。</p>
+            <p>无需专业绘画功底，只要你热爱生活、愿意用画笔记录美好，就能加入我们。现场将提供简易画具试用，还有旅行达人分享写生构图小技巧，让你轻松捕捉城市之美。</p>
+            <p id="intro">重要提示：请务必携带个人写生本（无写生本可现场购买简易版），活动全程禁止商业摄影，作品可自愿展示交流。</p>
+        </div>
+
+        <!-- ③活动报名信息表格区 -->
+        <div>
+            <h3>活动报名名单</h3>
+            <table>
+                <tr>
+                    <th>编号</th>
+                    <th>姓名</th>
+                    <th>写生专长</th>
+                    <th>旅行偏好</th>
+                    <th>联系方式</th>
+                    <th>报名状态</th>
+                </tr>
+                <tr>
+                    <td>01</td>
+                    <td>林晓</td>
+                    <td>钢笔速写</td>
+                    <td>老街区探索</td>
+                    <td>138****5678</td>
+                    <td>已确认 <a href="#">查看作品</a></td>
+                </tr>
+                <tr>
+                    <td>02</td>
+                    <td>陈阳</td>
+                    <td>水彩风景</td>
+                    <td>自然景区写生</td>
+                    <td>139****8765</td>
+                    <td>已确认 <a href="#">查看作品</a></td>
+                </tr>
+                <tr>
+                    <td>03</td>
+                    <td>张明宇</td>
+                    <td>铅笔素描</td>
+                    <td>城市建筑记录</td>
+                    <td>137****4321</td>
+                    <td>待确认</td>
+                </tr>
+                <tr>
+                    <td>04</td>
+                    <td>李悦</td>
+                    <td>彩铅手绘</td>
+                    <td>烟火气场景</td>
+                    <td>136****9876</td>
+                    <td>已确认 <a href="#">查看作品</a></td>
+                </tr>
+                <tr>
+                    <td>05</td>
+                    <td>王浩</td>
+                    <td>数码写生</td>
+                    <td>小众打卡地</td>
+                    <td>135****2345</td>
+                    <td>候补名单</td>
+                </tr>
+                <tr>
+                    <td>06</td>
+                    <td>赵琳</td>
+                    <td>马克笔创作</td>
+                    <td>历史建筑写生</td>
+                    <td>134****6789</td>
+                    <td>已确认 <a href="#">查看作品</a></td>
+                </tr>
+            </table>
+            <!-- 表格6行（满足5行以上要求），包含写生相关信息 -->
+        </div>
+
+        <!-- ④页面链接区 -->
+        <div>
+            <h3>相关链接</h3>
+            <div>
+                <a href="https://hongchenwusdnu.github.io/bookstore/job4.html" class="red">查看往期写生作品</a>
+                <a href="https://liusecond322.github.io/liudier-s-jobs/job3.html" class="blue">咨询写生活动详情</a>
+            </div>
+            <!-- 链接文字与旅途、速写、记录相关（尾号9要求） -->
+        </div>
+
+        <!-- ⑤底部公告区 -->
+        <div class="notice">
+            <h3>活动公告</h3>
+            <p>1. 活动时间：2024年10月26日（周六）19:00-21:30，迟到15分钟以上视为自动放弃席位。<br>
+               2. 活动地点：济南市历下区曲水亭街12号「青禾书店」二楼多功能厅，可乘坐3路、101路公交车到「芙蓉街」站下车步行5分钟。</p>
+            <p>3. 报名截止时间：2024年10月24日24:00，报名成功后将通过短信发送活动须知，请保持手机畅通。<br>
+               4. 活动费用：39元/人（含饮用水、简易画具试用、场地费），学生凭学生证可享29元优惠价。</p>
+            <p>5. 温馨提示：现场提供免费存包服务，建议穿着舒适衣物，携带个人常用画具（如钢笔、彩铅等），禁止携带大型画板。<br>
+               6. 如需取消报名，请至少提前24小时联系客服（电话：138****0000），否则将影响后续活动报名资格。</p>
+        </div>
+    </div>
+</body>
+</html>
